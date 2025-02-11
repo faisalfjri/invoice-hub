@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Invoice Hub
 
-## Getting Started
+This project is a simple invoice management system built with Next.js 15 App Router, React Hook Form, Zod validation, Dexie.js, TailwindCss and MUI components. The application consists of two main pages: the Add Invoice page and the My Invoices page.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Add Invoice Page
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+![Add Invoice Page](public/screenshots/add-invoice.png)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Clean form interface with fields:
+  - Invoice Name (with validation)
+  - Invoice Number (auto-generated with "INV" prefix)
+  - Due Date (with date picker)
+  - Amount (with currency formatting in Rupiah)
+  - Status dropdown (Paid/Unpaid/Pending)
+- Success notification toast after submission
+- Validation using React Hook Form and Zod
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### My Invoices Page
 
-## Learn More
+![My Invoices Page](public/screenshots/list-invoices.png)
 
-To learn more about Next.js, take a look at the following resources:
+- Table view of invoices with columns:
+  - Invoice Name & Number
+  - Due Date
+  - Status (with colored badges: green for Paid, red for Unpaid, yellow for Pending)
+  - Amount (formatted in Rupiah)
+  - Actions menu (Delete)
+- Search functionality (updates URL query params)
+- Status filter dropdown (updates URL query params)
+- Data persistence to prevent loss on page refresh
+- Proper loading and error states
+- Responsive design
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Technologies Used
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Next.js 15 (App Router)** for frontend framework
+- **TypeScript** with strict mode enabled
+- **React Hook Form** for form handling
+- **Zod** for validation
+- **MUI (Material-UI)** for UI components
+- **Tailwind CSS** for styling and responsive design
+- **Dexie.js** for client-side IndexedDB storage
 
-## Deploy on Vercel
+## Setup Instructions
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Prerequisites
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Node.js 18+
+- pnpm or npm
+
+### Installation
+
+1. Clone the repository:
+   ```sh
+   git clone https://github.com/faisalfjri/invoice-hub.git
+   cd invoice-hub
+   ```
+2. Install dependencies:
+   ```sh
+   npm install --force
+   ```
+3. Start the development server:
+   ```sh
+   npm run dev
+   ```
+
+## Technical Decisions
+
+- **Next.js App Router**: Provides better performance and server-side rendering.
+- **React Hook Form & Zod**: Efficient and scalable form validation.
+- **MUI Components**: Ensures a consistent design and responsive UI.
+- **Dexie.js**: Keeps invoices data persistent on refresh.
+
+## License
+
+This project is open-source under the MIT License.
+
+## Author
+
+[Faisal Fajri](https://github.com/faisalfjri)

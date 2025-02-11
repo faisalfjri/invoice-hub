@@ -1,0 +1,38 @@
+export const dummy_invoices = [
+  {
+    id: "INV202501",
+    name: "Internet Subscription",
+    dueDate: "Jan 13, 2025",
+    status: "Paid",
+    statusBg: "success.light",
+    statusColor: "success.contrastText",
+    amount: "Rp 582.901",
+  },
+  {
+    id: "INV202502",
+    name: "Electricity Bill",
+    dueDate: "Feb 04, 2025",
+    status: "Paid",
+    statusBg: "success.light",
+    statusColor: "success.contrastText",
+    amount: "Rp 311.909",
+  },
+  {
+    id: "INV202503",
+    name: "Gym Membership",
+    dueDate: "Feb 23, 2025",
+    status: "Unpaid",
+    statusBg: "error.light",
+    statusColor: "error.contrastText",
+    amount: "Rp 425.000",
+  },
+  {
+    id: "INV202504",
+    name: "Phone Bill",
+    dueDate: "Feb 23, 2025",
+    status: "Pending",
+    statusBg: "warning.light",
+    statusColor: "warning.contrastText",
+    amount: "Rp 148.891",
+  },
+];
